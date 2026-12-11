@@ -1,23 +1,37 @@
 <p align="center">
-<img width="205" height="205" alt="cpvrs-gif-redding-weddy" src="https://github.com/user-attachments/assets/af367d8b-a2b6-4802-b271-3326c2107ba2" />
-<img width="415" height="230" alt="tumblr_698b99ef6c34425c3b4534eff8a7ac2b_99b96361_400" src="https://github.com/user-attachments/assets/dee92442-00c2-4a32-9d21-908ed7ee3e3d"/>
-
-<img width="205" height="205" alt="cpvrs-gif2" src="https://github.com/user-attachments/assets/fc3ef399-d099-4c50-a054-23548cc0096c" />
+WIP!!!
     </a>
 </p>
+
+<p align="center">
+<img width="250" height="250" alt="doomsday-chesspiece" src="https://github.com/user-attachments/assets/1ab005da-611a-499d-ab47-02607e32ac16" />
+    </a>
+</p>
+
+<div align="center"> <img src="https://komarev.com/ghpvc/?username=purgatorysilverstar&label=Visitor&color=7a70b8&style=plastic&base=1000" />
 
 <p align="center">  
-<a><img src="https://readme-typing-svg.herokuapp.com?font=Merriweather&size=11&duration=5016&pause=1000&color=407131A9&center=true&vCenter=true&width=435&lines=%22When+he+died%2C+all+things+soft+and+beautiful+and+bright+would+be+buried+with+him.%22" alt="Typing SVG" /></a>
-    </a>
+<a><img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=600&size=15&letterSpacing=+normal&pause=1000&color=97198ECA&width=435&lines=%22I+find+scars+are+far+more+vivid+reminders+than+memories%22" alt="Typing SVG" /></a>
+   
+</a>
 </p>
+
+<details>
+  <summary> awards </summary>
+@marvelous-pt
+    
+</details>
+</div>
+
 
 
 <p align="center">
-<img width="191" height="26" alt="divider-tumblr" src="https://github.com/user-attachments/assets/a4fb440f-3fb5-430e-829c-104bed2fb143"/>
+<img width="300" height="15" alt="ezgif-7d2e0f56178a914c" src="https://github.com/user-attachments/assets/4718cf12-1be4-465b-bb72-8c8c244e9fcb" />
     </a>
 </p>
 
+
 <p align="center"> 
-C+H is encouraged! Please please talk to me and whispers are also welcomed!!</br> You'll usually find me around spawn, near the cafe and/or sitting with friends.
+C+H is encouraged! Please please talk to me and whispers are also welcomed!!</br> You'll usually find me around spawn, near the cafe and/or sitting with friends
     </a>
 </p>
