@@ -1,9 +1,9 @@
 <p align="center">
-<img width="250" height="250" alt="doomsday-chesspiece" src="https://github.com/user-attachments/assets/1ab005da-611a-499d-ab47-02607e32ac16" />
+<img width="220" height="220" alt="doomsday-chesspiece" src="https://github.com/user-attachments/assets/1ab005da-611a-499d-ab47-02607e32ac16" />
 
-<img width="430" height="245" alt="IMG_4327" src="https://github.com/user-attachments/assets/15140043-2dbb-4c33-9bcf-f52d6341e729" />
+<img width="400" height="225" alt="IMG_4327" src="https://github.com/user-attachments/assets/15140043-2dbb-4c33-9bcf-f52d6341e729" />
 
-<img width="250" height="250" alt="errik-dp" src="https://github.com/user-attachments/assets/10a9a9cf-bd8e-4956-87c8-6e3f05b2bd2a" />
+<img width="225" height="225" alt="errik-dp" src="https://github.com/user-attachments/assets/10a9a9cf-bd8e-4956-87c8-6e3f05b2bd2a" />
     </a>
 </p>
 
